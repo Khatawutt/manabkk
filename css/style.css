@@ -67,11 +67,12 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .header { position: sticky; top: 0; z-index: 100; background: rgba(10,10,10,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--color-border); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-height); }
 .logo-img { display: block; width: 140px; height: auto; }
-.logo-img { width: 140px; }
 
-.nav-list { display: flex; gap: 2.2rem; }
+.nav-list { display: flex; gap: 2rem; }
 .nav-link { font-family: var(--font-head); font-size: 0.95rem; font-weight: 400; color: var(--color-text-muted); transition: color var(--transition); }
 .nav-link:hover, .nav-link.active { color: var(--color-gold); }
+.nav-link-promo { color: var(--color-gold) !important; }
+.nav-link-promo:hover { color: var(--color-gold-light) !important; }
 .nav-cta { font-family: var(--font-head); font-size: 0.9rem; font-weight: 600; padding: 0.55rem 1.25rem; background: var(--color-gold); color: var(--color-black); border-radius: var(--radius); transition: var(--transition); }
 .nav-cta:hover { background: var(--color-gold-light); transform: translateY(-1px); }
 .nav-toggle { display: none; width: 32px; height: 24px; position: relative; z-index: 200; }
@@ -99,18 +100,102 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
 
 /* ==========================================================================
+   Promotion Banner — Father's Day 2026
+   ========================================================================== */
+.promo-banner {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #0d1a0f 0%, #1a2e1c 55%, #0a1a0c 100%);
+  border-top: 1px solid #2a3d2c;
+  border-bottom: 1px solid #2a3d2c;
+  position: relative;
+  overflow: hidden;
+}
+.promo-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 25% 50%, rgba(197,160,89,0.08) 0%, transparent 60%);
+  pointer-events: none;
+}
+.promo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+.promo-content { flex: 1; }
+.promo-eyebrow {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  margin-bottom: 0.65rem;
+}
+.promo-headline {
+  font-family: var(--font-head);
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.2;
+  margin-bottom: 0.9rem;
+  letter-spacing: -0.5px;
+}
+.promo-sub {
+  font-size: 1.08rem;
+  color: #d4c59e;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+.promo-detail {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1.75rem;
+}
+.promo-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.promo-visual {
+  flex-shrink: 0;
+  text-align: center;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(197,160,89,0.2);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2.5rem;
+  min-width: 160px;
+}
+.promo-gift-icon { font-size: 2.75rem; margin-bottom: 0.6rem; }
+.promo-visual-label {
+  font-family: var(--font-head);
+  font-size: 0.88rem;
+  color: #d4c59e;
+  line-height: 1.6;
+  margin: 0;
+}
+.promo-visual-date {
+  display: block;
+  color: var(--color-gold);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+}
+
+/* ==========================================================================
    Section Header
    ========================================================================== */
 .section-header { text-align: center; max-width: 700px; margin: 0 auto 4rem; }
 .section-kicker { display: inline-block; font-family: var(--font-head); font-size: 0.85rem; font-weight: 600; letter-spacing: 2px; color: var(--color-gold); text-transform: uppercase; margin-bottom: 1rem; }
 .section-title { font-family: var(--font-head); font-size: clamp(2rem, 3vw, 3rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.5px; margin-bottom: 1rem; }
 .section-description { font-size: 1.05rem; color: var(--color-text-muted); }
+
 /* ==========================================================================
    About
    ========================================================================== */
 .about { padding: 7rem 0; background: var(--color-black-soft); }
 .section-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
 .about-image-placeholder { position: relative; width: 100%; padding-top: 70%; background: linear-gradient(135deg, var(--color-black-card) 0%, var(--color-border) 100%); border-radius: var(--radius-lg); overflow: hidden; }
+.about-visual { position: relative; }
 .about-stat { position: absolute; background: var(--color-black-card); border: 1px solid var(--color-border); padding: 1rem 1.25rem; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
 .stat-1 { bottom: 1.5rem; left: 1.5rem; }
 .stat-2 { top: 1.5rem; right: 1.5rem; }
@@ -148,6 +233,9 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .portfolio-image { width: 100%; padding-top: 70%; background: linear-gradient(135deg, var(--color-border) 0%, var(--color-black-card) 100%); position: relative; overflow: hidden; }
 .portfolio-content { padding: 1.5rem; }
 .portfolio-category { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.6rem; }
+.portfolio-title { font-family: var(--font-head); font-size: 1.15rem; font-weight: 600; color: var(--color-white); margin-bottom: 0.5rem; }
+.portfolio-text { font-size: 0.9rem; color: var(--color-text-muted); }
+
 /* ==========================================================================
    Testimonials
    ========================================================================== */
@@ -166,6 +254,8 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .cta { padding: 6rem 0; background: linear-gradient(135deg, var(--color-black-card) 0%, var(--color-black) 100%); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .cta-title { font-family: var(--font-head); font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 700; margin-bottom: 0.75rem; }
+.cta-text { color: var(--color-text-muted); font-size: 1.05rem; }
+
 /* ==========================================================================
    Contact
    ========================================================================== */
@@ -186,8 +276,9 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .form-input, .form-textarea { width: 100%; background: var(--color-black); border: 1px solid var(--color-border); color: var(--color-text); padding: 0.85rem 1rem; border-radius: var(--radius); font-family: var(--font-body); font-size: 0.95rem; transition: var(--transition); }
 .form-input:focus, .form-textarea:focus { outline: none; border-color: var(--color-gold); }
 .form-textarea { min-height: 140px; resize: vertical; }
+
 /* ==========================================================================
-   Branch Cards (Mood & Tone by Branch)
+   Branch Cards
    ========================================================================== */
 .contact-branches { margin-top: 2.5rem; }
 .branch-section-title { font-family: var(--font-head); font-size: 1rem; font-weight: 700; color: var(--color-gold); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 1rem; display: block; }
@@ -198,33 +289,32 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .branch-info { display: flex; flex-direction: column; gap: 0.5rem; }
 .branch-name { font-family: var(--font-head); font-weight: 600; color: var(--color-white); font-size: 1.05rem; }
 .branch-tagline { font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 0.5rem; }
-.branch-detail { margin: 0; font-size: 0.85rem; color: var(--color-text-muted); display: flex; gap: 0.5rem; }
+.branch-detail { margin: 0; font-size: 0.85rem; color: var(--color-text-muted); display: flex; gap: 0.5rem; justify-content: center; }
 .detail-label { font-weight: 700; color: var(--color-gold); min-width: 65px; flex-shrink: 0; }
 .detail-value { color: var(--color-text); }
 .branch-map, .branch-social { font-size: 0.85rem; color: var(--color-gold); text-decoration: underline; transition: var(--transition); }
-.branch-map:hover, .branch-social:hover { color: var(--color-gold-light); text-decoration: underline; }
+.branch-map:hover, .branch-social:hover { color: var(--color-gold-light); }
 
-/* Branch: Mana Garden (Nature, softer, cream gold) */
 .branch-garden { --branch-accent: #d4c59e; --branch-accent-light: #e8dfc8; --branch-bg: #1a1f18; --branch-bg-soft: #222a20; --branch-border: #3a4032; --branch-text: #f0ede0; --branch-text-muted: #b8c0a8; }
+.branch-garden .branch-card { border-color: var(--branch-border); background: var(--branch-bg); }
+.branch-garden .branch-card:hover { border-color: var(--branch-accent); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
 .branch-garden .branch-name { color: var(--branch-text); }
 .branch-garden .branch-tagline { color: var(--branch-accent); }
-.branch-garden .branch-detail { color: var(--branch-text-muted); }
 .branch-garden .detail-label { color: var(--branch-accent); }
 .branch-garden .detail-value { color: var(--branch-text); }
 .branch-garden .branch-map, .branch-garden .branch-social { color: var(--branch-accent); }
 .branch-garden .branch-map:hover, .branch-garden .branch-social:hover { color: var(--branch-accent-light); }
-.branch-garden .branch-card { border-color: var(--branch-border); background: var(--branch-bg); }
-.branch-garden .branch-card:hover { border-color: var(--branch-accent); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
 
-/* Branch: Mana Ratchayothin (Urban, deeper, forest gold) */
 .branch-ratchayothin { --branch-accent: #b8a16e; --branch-accent-light: #c9b894; --branch-bg: #0f1512; --branch-bg-soft: #171d19; --branch-border: #2d3530; --branch-text: #e8e2d0; --branch-text-muted: #9ea094; }
+.branch-ratchayothin .branch-card { border-color: var(--branch-border); background: var(--branch-bg); }
+.branch-ratchayothin .branch-card:hover { border-color: var(--branch-accent); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
 .branch-ratchayothin .branch-name { color: var(--branch-text); }
 .branch-ratchayothin .branch-tagline { color: var(--branch-accent); }
-.branch-ratchayothin .branch-detail { color: var(--branch-text-muted); }
 .branch-ratchayothin .detail-label { color: var(--branch-accent); }
 .branch-ratchayothin .detail-value { color: var(--branch-text); }
 .branch-ratchayothin .branch-map, .branch-ratchayothin .branch-social { color: var(--branch-accent); }
 .branch-ratchayothin .branch-map:hover, .branch-ratchayothin .branch-social:hover { color: var(--branch-accent-light); }
+
 /* ==========================================================================
    Footer
    ========================================================================== */
@@ -233,6 +323,17 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .footer-brand .logo-img { width: 120px; }
 .footer-tagline { font-size: 0.9rem; color: var(--color-text-muted); margin-top: 0.6rem; max-width: 280px; line-height: 1.6; }
 .footer-notice p { font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.4rem; }
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn { display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-head); font-size: 0.95rem; font-weight: 600; padding: 0.85rem 1.75rem; border-radius: var(--radius); transition: var(--transition); cursor: pointer; border: none; }
+.btn-primary { background: var(--color-gold); color: var(--color-black); }
+.btn-primary:hover { background: var(--color-gold-light); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(197, 160, 89, 0.35); }
+.btn-outline { background: transparent; color: var(--color-text); border: 1px solid var(--color-border); }
+.btn-outline:hover { border-color: var(--color-gold); color: var(--color-gold); }
+.btn-large { padding: 1rem 2.2rem; font-size: 1.05rem; }
+.btn-form { width: 100%; padding: 0.95rem; }
 
 /* ==========================================================================
    Responsive
@@ -248,7 +349,8 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
   .cta-inner { flex-direction: column; text-align: center; }
   .footer-inner { flex-direction: column; align-items: center; text-align: center; }
   .about-image-placeholder { padding-top: 55%; }
-  .branches-grid { gap: 1rem; }
+  .promo-inner { flex-direction: column; }
+  .promo-visual { width: 100%; padding: 1.5rem; }
 }
 @media (max-width: 480px) {
   .container { padding: 0 1rem; }
@@ -260,24 +362,3 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
-
-.branch-ratchayothin .branch-card { border-color: var(--branch-border); background: var(--branch-bg); }
-.branch-ratchayothin .branch-card:hover { border-color: var(--branch-accent); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
-
-
-.cta-text { color: var(--color-text-muted); font-size: 1.05rem; }
-
-.portfolio-title { font-family: var(--font-head); font-size: 1.15rem; font-weight: 600; color: var(--color-white); margin-bottom: 0.5rem; }
-.portfolio-text { font-size: 0.9rem; color: var(--color-text-muted); }
-
-
-/* ==========================================================================
-   Buttons
-   ========================================================================== */
-.btn { display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-head); font-size: 0.95rem; font-weight: 600; padding: 0.85rem 1.75rem; border-radius: var(--radius); transition: var(--transition); cursor: pointer; border: none; }
-.btn-primary { background: var(--color-gold); color: var(--color-black); }
-.btn-primary:hover { background: var(--color-gold-light); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(197, 160, 89, 0.35); }
-.btn-outline { background: transparent; color: var(--color-text); border: 1px solid var(--color-border); }
-.btn-outline:hover { border-color: var(--color-gold); color: var(--color-gold); }
-.btn-large { padding: 1rem 2.2rem; font-size: 1.05rem; }
-.btn-form { width: 100%; padding: 0.95rem; }
