@@ -216,6 +216,10 @@
     </div>
   </section>
 
+  <section class="promo-strip" data-until="2026-12-06T00:00:00+07:00">
+    <a href="/zh/fathers-day"><span class="promo-tag">父亲节 · 12月5日</span><span>提前订位，即赠爸爸格纹泰式花环礼盒</span><span class="promo-go">查看详情 →</span></a>
+  </section>
+
   <section class="mission" id="about">
     <div class="wrap">
       <div class="story-centered">
@@ -349,6 +353,9 @@
     <div class="wrap tiny">© MANA Group · 曼谷</div>
   </footer>
 <script>
+document.querySelectorAll("[data-until]").forEach(function (el) {
+  if (Date.now() >= Date.parse(el.getAttribute("data-until"))) el.remove();
+});
 document.querySelectorAll(".lang-switch a[hreflang]").forEach(function (a) {
   a.addEventListener("click", function () {
     try { localStorage.setItem("mana-lang", a.getAttribute("hreflang")); } catch (e) {}

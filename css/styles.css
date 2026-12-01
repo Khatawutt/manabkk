@@ -608,3 +608,24 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
   outline: 2px solid var(--gold);
   outline-offset: 3px;
 }
+
+/* ---- Father's Day 2026 promo ---- */
+.fd-hero { padding-bottom: 40px; }
+.fd-hero .intro-copy h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.fd-hero .lede { margin: 18px 0 24px; }
+.fd-hero .lede strong { color: var(--gold); font-weight: 500; }
+.fd-art { margin: 0; }
+.fd-art img { aspect-ratio: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+.fd-art figcaption { color: var(--muted); font-size: 0.82rem; margin-top: 10px; text-align: center; }
+.fd-details { padding-top: 24px; }
+.fd-details h2 { margin-top: 48px; }
+.fd-terms { max-width: 800px; padding-left: 1.3em; color: var(--ivory); line-height: 1.9; }
+.fd-terms li::marker { color: var(--gold); }
+.promo-strip { padding: 0; background: var(--bg-elev); border-bottom: 1px solid var(--line); }
+.promo-strip a {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
+  padding: 14px 20px; color: var(--ivory); text-decoration: none; text-align: center;
+}
+.promo-strip a:hover { background: var(--gold-dim); }
+.promo-strip .promo-tag { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.promo-strip .promo-go { color: var(--gold); white-space: nowrap; }
