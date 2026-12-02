@@ -164,13 +164,14 @@ nav.site-nav a:hover, nav.site-nav a[aria-current="page"] {
   box-shadow: 0 1px 0 var(--gold);
 }
 
-/* 6 menu items + language switch: tighten spacing on narrow desktops so it stays on one line */
-@media (min-width: 1061px) and (max-width: 1180px) {
-  nav.site-nav { gap: 6px 18px; }
-  nav.site-nav a { letter-spacing: 0.08em; }
+/* The English menu labels are longer (e.g. "Frequently asked questions"): tighten spacing so the 6 items stay on one line */
+@media (min-width: 1151px) {
+  html[lang="en"] nav.site-nav { gap: 6px 14px; }
+  html[lang="en"] nav.site-nav a { letter-spacing: 0.06em; }
 }
 
-@media (max-width: 1060px) {
+/* Below 1150px the 6 menu items no longer fit on one line, so use the hamburger menu */
+@media (max-width: 1150px) {
   .brand-link span { display: none; }
   .nav-toggle { display: flex; }
   nav.site-nav {
