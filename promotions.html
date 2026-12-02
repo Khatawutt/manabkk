@@ -60,7 +60,13 @@
       </label>
       <nav class="site-nav" aria-label="หลัก">
         <a href="/">หน้าแรก</a>
-        <a href="/promotions" aria-current="page">โปรโมชั่น</a>
+        <div class="nav-item has-sub">
+          <a href="/promotions" aria-current="page">โปรโมชั่น</a>
+          <div class="sub-nav" aria-label="เมนูย่อยโปรโมชั่น">
+            <a href="https://christmas-preorder-th.vercel.app/">Christmas Pre-order</a>
+            <a href="/promotions">โปรโมชั่นหน้าร้าน</a>
+          </div>
+        </div>
         <a href="/catering">MANA Catering</a>
         <a href="/garden">Mana Garden</a>
         <a href="/ratchayothin">Mana Ratchayothin</a>
@@ -78,9 +84,12 @@
 
 
   <main id="main">
+  <section class="promo-strip xmas-strip" data-until="2026-12-26T00:00:00+07:00">
+    <a href="https://christmas-preorder-th.vercel.app/"><span class="promo-tag">Christmas Pre-order 2026</span><span>พรีออเดอร์กล่องคุกกี้ & ฟรุตเค้กคริสต์มาส 350.- / 550.- · รับที่สาขา 3–25 ธ.ค.</span><span class="promo-go">สั่งเลย →</span></a>
+  </section>
   <section class="page-hero">
     <div class="wrap">
-      <p class="kicker">Promotions</p>
+      <p class="kicker">โปรโมชั่นหน้าร้าน</p>
       <h1>โปรโมชั่น</h1>
       <p class="note">โปรโมชั่นและกิจกรรมพิเศษจาก Mana Garden และ Mana Ratchayothin อัปเดตไว้ที่หน้านี้</p>
     </div>

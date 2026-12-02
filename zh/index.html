@@ -193,7 +193,13 @@
       </label>
       <nav class="site-nav" aria-label="主导航">
         <a href="/zh/" aria-current="page">首页</a>
-        <a href="/zh/promotions">优惠活动</a>
+        <div class="nav-item has-sub">
+          <a href="/zh/promotions">优惠活动</a>
+          <div class="sub-nav" aria-label="优惠活动子菜单">
+            <a href="https://christmas-preorder-th.vercel.app/">圣诞预订</a>
+            <a href="/zh/promotions">店内优惠</a>
+          </div>
+        </div>
         <a href="/zh/catering">MANA 外烩</a>
         <a href="/zh/garden">Mana Garden</a>
         <a href="/zh/ratchayothin">Mana Ratchayothin</a>
@@ -210,6 +216,9 @@
   </header>
 
   <main id="main">
+  <section class="promo-strip xmas-strip" data-until="2026-12-26T00:00:00+07:00">
+    <a href="https://christmas-preorder-th.vercel.app/"><span class="promo-tag">Christmas Pre-order 2026</span><span>圣诞曲奇及水果蛋糕礼盒 350 / 550 泰铢 · 12月3日至25日到店自取</span><span class="promo-go">立即预订（泰文）→</span></a>
+  </section>
   <section class="hero" id="top">
     <div class="hero-bg" role="img" aria-label="Mana Garden 的草坪与白色建筑"></div>
     <div class="hero-inner">
