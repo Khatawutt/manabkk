@@ -712,3 +712,39 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
   .xmas-strip a { flex-direction: column; gap: 6px; padding: 16px; }
   .xmas-strip .promo-go { font-size: 1.02rem; }
 }
+
+/* ---- Catering set menus (/catering) ---- */
+/* Prices and step numbers: Cormorant with lining figures (MANA numeral rule), so "1" never reads as "I" */
+.set-price strong, .step-no {
+  font-family: "Cormorant", var(--font-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  font-weight: 600;
+}
+.sets-title { margin-top: 56px; }
+.menu-sets { display: grid; gap: 32px; margin-top: 24px; }
+.menu-set {
+  background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 28px 26px 22px;
+}
+.menu-set-head {
+  display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px 24px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--line);
+}
+.menu-set-head .kicker { margin-bottom: 4px; }
+.menu-set-head h3 { margin: 0; font-size: clamp(1.6rem, 3.6vw, 2.2rem); font-weight: 500; }
+.menu-set-head .set-price strong { font-size: 2.8rem; }
+.set-step { padding: 20px 0 6px; }
+.set-step + .set-step { border-top: 1px dashed var(--line); }
+.set-step h4 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 14px; font-size: 1.08rem; font-weight: 500; color: var(--ivory); }
+.step-no { color: var(--gold); font-size: 1.5rem; line-height: 1; }
+.set-step small { color: var(--muted); font-size: 0.85rem; font-weight: 400; }
+.dish-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.dish-grid li { display: flex; flex-direction: column; gap: 8px; text-align: center; font-size: 0.93rem; line-height: 1.4; color: var(--ivory); }
+.dish-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; background: #e9e9ec; }
+.step-note { margin: 0; color: var(--ivory); }
+@media (max-width: 600px) {
+  .menu-set { padding: 22px 16px 16px; }
+  .dish-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .menu-set-head .set-price strong { font-size: 2.3rem; }
+}
