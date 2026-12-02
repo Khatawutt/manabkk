@@ -164,13 +164,13 @@ nav.site-nav a:hover, nav.site-nav a[aria-current="page"] {
   box-shadow: 0 1px 0 var(--gold);
 }
 
-/* 5 menu items + language switch: tighten spacing on narrow desktops so it stays on one line */
-@media (min-width: 901px) and (max-width: 1180px) {
+/* 6 menu items + language switch: tighten spacing on narrow desktops so it stays on one line */
+@media (min-width: 1061px) and (max-width: 1180px) {
   nav.site-nav { gap: 6px 18px; }
   nav.site-nav a { letter-spacing: 0.08em; }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1060px) {
   .brand-link span { display: none; }
   .nav-toggle { display: flex; }
   nav.site-nav {
@@ -661,3 +661,19 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
 .promo-empty[hidden] { display: none; }
 .promo-empty h2 { margin-top: 0; }
 .promo-empty .btn-row { justify-content: center; margin-top: 20px; }
+
+/* ---- MANA Catering (/catering) ---- */
+.catering-section { padding-top: 8px; }
+.catering-section h2 { margin-top: 48px; }
+.set-cards { display: grid; gap: 20px; }
+@media (min-width: 700px) { .set-cards { grid-template-columns: 1fr 1fr; } }
+.set-card {
+  display: flex; flex-direction: column; gap: 8px; padding: 26px 24px;
+  background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.set-card .badge { align-self: flex-start; margin: 0; }
+.set-card h2 { margin: 4px 0 0; font-size: 1.5rem; }
+.set-price { margin: 0; color: var(--gold); }
+.set-price strong { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 500; line-height: 1; }
+.set-price span { color: var(--muted); font-size: 0.9rem; }
+.set-items { margin: 0; color: var(--ivory); }

@@ -151,6 +151,36 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://manabkk.com/zh/promotions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manabkk.com/promotions"/>
   </url>
+  <url>
+    <loc>https://manabkk.com/catering</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="th" href="https://manabkk.com/catering"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manabkk.com/en/catering"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://manabkk.com/zh/catering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manabkk.com/catering"/>
+  </url>
+  <url>
+    <loc>https://manabkk.com/en/catering</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="th" href="https://manabkk.com/catering"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manabkk.com/en/catering"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://manabkk.com/zh/catering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manabkk.com/catering"/>
+  </url>
+  <url>
+    <loc>https://manabkk.com/zh/catering</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="th" href="https://manabkk.com/catering"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://manabkk.com/en/catering"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://manabkk.com/zh/catering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manabkk.com/catering"/>
+  </url>
   <url><loc>https://manabkk.com/fathers-day</loc></url>
   <url><loc>https://manabkk.com/en/fathers-day</loc></url>
   <url><loc>https://manabkk.com/zh/fathers-day</loc></url>
