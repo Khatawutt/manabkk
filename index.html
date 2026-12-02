@@ -217,6 +217,10 @@
     </div>
   </section>
 
+  <section class="promo-strip" data-until="2026-12-06T00:00:00+07:00">
+    <a href="/fathers-day"><span class="promo-tag">วันพ่อ 5 ธ.ค.</span><span>จองโต๊ะล่วงหน้า รับ Gift Set พวงมาลัยผ้าขาวม้าให้คุณพ่อ</span><span class="promo-go">ดูรายละเอียด →</span></a>
+  </section>
+
   <section class="mission" id="about">
     <div class="wrap">
       <div class="story-centered">
@@ -352,6 +356,9 @@
     <div class="wrap tiny">© MANA Group · กรุงเทพฯ</div>
   </footer>
 <script>
+document.querySelectorAll("[data-until]").forEach(function (el) {
+  if (Date.now() >= Date.parse(el.getAttribute("data-until"))) el.remove();
+});
 document.querySelectorAll(".lang-switch a[hreflang]").forEach(function (a) {
   a.addEventListener("click", function () {
     try { localStorage.setItem("mana-lang", a.getAttribute("hreflang")); } catch (e) {}
