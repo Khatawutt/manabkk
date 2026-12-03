@@ -780,15 +780,25 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
   .ev-gallery-3 { grid-template-columns: 2fr 1fr; }
 }
 @media (max-width: 799px) { .ev-gallery img:first-child { grid-column: span 2; aspect-ratio: 16 / 10; } }
-.ev-gallery-events { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.ev-gallery-events img:first-child { grid-column: auto; aspect-ratio: 4 / 3; }
+.ev-gallery-events,
+.ev-gallery-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ev-gallery-events img:first-child,
+.ev-gallery-4 img:first-child {
+  grid-column: auto;
+  aspect-ratio: 4 / 3;
+}
 @media (min-width: 800px) {
-  .ev-gallery-events {
+  .ev-gallery-events,
+  .ev-gallery-4 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     grid-auto-rows: 210px;
   }
   .ev-gallery-events img,
-  .ev-gallery-events img:first-child {
+  .ev-gallery-events img:first-child,
+  .ev-gallery-4 img,
+  .ev-gallery-4 img:first-child {
     grid-column: auto;
     grid-row: auto;
     aspect-ratio: auto;
@@ -836,7 +846,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
 .ev-food .info-item p { color: var(--muted); }
 .ev-food .info-item a { color: var(--gold); }
 @media (min-width: 800px) {
-  .ev-gallery-4 img:last-child { grid-column: span 2; object-position: center 42%; }
+  .ev-gallery-4 img:last-child { object-position: center 42%; }
 }
 .ev-table { table-layout: fixed; }
 .ev-table thead td { width: 22%; }
@@ -863,7 +873,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
 .ev-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .ev-chips li { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; color: var(--ivory); }
 .ev-chips li span { color: var(--gold); margin-right: 6px; font-size: 0.82rem; letter-spacing: 0.04em; }
-@media (max-width: 799px) { .ev-gallery-4 img:last-child { grid-column: span 2; aspect-ratio: 16 / 10; object-position: center 42%; } }
 @media (min-width: 800px) { .ev-stats:has(> div:nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 799px) { .ev-stats > div:last-child:nth-child(odd) { grid-column: span 2; } }
 
