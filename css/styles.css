@@ -845,6 +845,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .nav-toggle:focus-
 .ev-prep li::marker { color: var(--gold); }
 .ev-food .info-item p { color: var(--muted); }
 .ev-food .info-item a { color: var(--gold); }
+.ev-food .set-menu { margin-top: 12px; }
+.ev-food .set-menu summary { color: var(--gold); cursor: pointer; font-weight: 600; text-underline-offset: 3px; }
+.ev-food .set-menu summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+.ev-food .set-menu ul { margin: 12px 0 0; padding-left: 1.2em; display: grid; gap: 10px; color: var(--ivory); }
+.ev-food .set-menu li::marker { color: var(--gold); }
+.ev-food .menu-source-note { margin: 10px 0 0; font-size: 0.88rem; }
+.ev-gallery-baan-piti img:first-child { grid-column: span 2; aspect-ratio: 16 / 10; }
+@media (min-width: 800px) {
+  .ev-gallery-baan-piti img:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+}
 @media (min-width: 800px) {
   .ev-gallery-4 img:last-child { object-position: center 42%; }
 }
