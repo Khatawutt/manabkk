@@ -151,11 +151,11 @@ p { margin: 0 0 1em; overflow-wrap: break-word; }
   height: 1.5px;
   background: var(--gold);
 }
-nav.site-nav { display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: flex-end; }
+nav.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; justify-content: flex-end; }
 nav.site-nav a {
   color: var(--muted);
   font-size: 0.78rem;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -163,11 +163,34 @@ nav.site-nav a:hover, nav.site-nav a[aria-current="page"] {
   color: var(--gold-2);
   box-shadow: 0 1px 0 var(--gold);
 }
-
-/* The English menu labels are longer (e.g. "Frequently asked questions"): tighten spacing so the 6 items stay on one line */
+nav.site-nav a.nav-member {
+  color: var(--gold-2);
+  font-weight: 500;
+}
 @media (min-width: 1151px) {
-  html[lang="en"] nav.site-nav { gap: 6px 14px; }
-  html[lang="en"] nav.site-nav a { letter-spacing: 0.06em; }
+  nav.site-nav a.nav-member {
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(220, 196, 133, 0.55);
+    background: var(--gold-dim);
+    box-shadow: none;
+  }
+  nav.site-nav a.nav-member:hover {
+    background: rgba(220, 196, 133, 0.26);
+    border-color: var(--gold);
+    box-shadow: none;
+  }
+  .nav-item.nav-member-item .sub-nav {
+    left: auto;
+    right: 0;
+    min-width: 210px;
+  }
+}
+
+/* The English menu labels are longer (e.g. "Frequently asked questions"): tighten spacing so all items stay on one line */
+@media (min-width: 1151px) {
+  html[lang="en"] nav.site-nav { gap: 6px 11px; }
+  html[lang="en"] nav.site-nav a { letter-spacing: 0.04em; font-size: 0.74rem; }
 }
 
 /* Below 1150px the 6 menu items no longer fit on one line, so use the hamburger menu */
