@@ -54,6 +54,26 @@
       "source": "/zh/mana-ratchayothin",
       "destination": "/zh/ratchayothin",
       "permanent": true
+    },
+    {
+      "source": "/member",
+      "destination": "https://mana-smart-crm.vercel.app/member/register",
+      "permanent": false
+    },
+    {
+      "source": "/en/member",
+      "destination": "https://mana-smart-crm.vercel.app/member/register",
+      "permanent": false
+    },
+    {
+      "source": "/zh/member",
+      "destination": "https://mana-smart-crm.vercel.app/member/register",
+      "permanent": false
+    },
+    {
+      "source": "/member/login",
+      "destination": "https://mana-smart-crm.vercel.app/member/login",
+      "permanent": false
     }
   ]
 }

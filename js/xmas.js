@@ -15,6 +15,7 @@
     c.setAttribute("aria-hidden", "true");
     document.body.appendChild(c);
     var ctx = c.getContext("2d");
+    if (!ctx) return;
     var dpr = Math.min(window.devicePixelRatio || 1, 2);
     var w, h, flakes = [];
 
