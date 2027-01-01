@@ -948,3 +948,21 @@ html.xmas .page-hero h1, html.xmas .hero h1 { text-shadow: 0 0 24px rgba(220, 19
 .newyear-copy h2 { font-size: clamp(1.8rem, 4.4vw, 2.8rem); margin: 4px 0 14px; }
 .newyear-copy p { margin: 0 0 12px; max-width: 46ch; }
 .newyear-copy .meta { color: var(--gold); letter-spacing: 0.08em; font-size: 0.9rem; }
+
+/* ---- THE MANA EXPERIENCE launch (Jan 2027) ---- */
+.mana-experience { padding: 48px 0 24px; }
+.mana-exp-inner { display: grid; gap: 28px 48px; align-items: center; }
+@media (min-width: 800px) {
+  .mana-exp-inner { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+}
+.mana-exp-art { margin: 0; }
+.mana-exp-art img {
+  width: 100%; height: auto; display: block;
+  border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--line);
+}
+.mana-exp-copy h2 { font-size: clamp(1.5rem, 3.6vw, 2.2rem); margin: 4px 0 14px; }
+.mana-exp-copy p { margin: 0 0 12px; max-width: 48ch; }
+.mana-exp-list { margin: 0 0 20px; padding-left: 1.2em; }
+.mana-exp-list li { margin: 0 0 6px; }
+.mana-exp-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.mana-exp-copy .meta { color: var(--gold); font-size: 0.9rem; }
